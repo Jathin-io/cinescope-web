@@ -44,7 +44,7 @@ https://cinescope-web1.netlify.app/
 
 - This product uses the TMDB API but is not endorsed or certified by TMDB.
 - Cinematic design tokens can be customized in `tailwind.config.js` and `src/index.css`.
-
+- This is the temporary website , made for only fun and entertainment.
 
 
 ## REFERENCE IMAGES 
